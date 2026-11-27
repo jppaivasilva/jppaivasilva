@@ -34,6 +34,12 @@ Eu sou o João Paulo, Gerente Executivo de Projetos Estratégicos e PMO na Costa
 ![](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
+## 📊 Estatísticas do GitHub
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jppaivasilva&show_icons=true&theme=tokyonight" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jppaivasilva&layout=compact&theme=tokyonight" alt="Linguagens mais usadas" />
+</p>
+
 ## Contato
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jppaivasilva)
 
