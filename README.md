@@ -9,6 +9,8 @@ Eu sou o João Paulo, Gerente Executivo de Projetos Estratégicos e PMO na Costa
 | ----------- | --------- | ----- |
 | [iPad Antigo](https://github.com/jppaivasilva/iPad-Antigo) | Transforma um iPad 2 (iOS 9) em painel de parede com relógio, tempo, agenda, notícias, dólar e porta-retratos, usando GitHub Actions para fazer o trabalho pesado | JavaScript, GitHub Actions |
 | [Bothierry](https://github.com/jppaivasilva/bothierry) | Bot de WhatsApp para grupo: conta mensagens, gera ranking e resumos, avisos automáticos e painel web com gráficos | JavaScript, Node.js, Baileys |
+| [MyPerformance](https://github.com/jppaivasilva/myperformance-web) | Painel pessoal para planejar treinos e registrar séries no iPhone ou no Mac, com login e sincronização pelo Firebase | JavaScript, Firebase, GitHub Pages |
+| [R6 Siege Tracker](https://github.com/jppaivasilva/r6-tracker) | Dashboard com as estatísticas ranqueadas do squad no Rainbow Six Siege, atualizado por tarefa agendada pela API da Arenyze | JavaScript, Node.js, GitHub Pages |
 
 ## 👔 Experiência
 | Cargo | Empresa | Foco |
